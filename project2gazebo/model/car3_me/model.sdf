@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<sdf version="1.10">
+  <model name="car3_me">
+    <static>true</static>
+    <link name="link">
+
+      <visual name="visual">
+        <geometry>
+          <mesh>
+            <uri>model://car3_me/meshes/black_car.glb</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      
+      </visual>
+
+      <collision name="collision">
+        <geometry>
+          <box><size>2 2.5 2.6</size></box>
+        </geometry>
+      </collision>
+
+    </link>
+  </model>
+</sdf>
